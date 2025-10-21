@@ -1,8 +1,11 @@
 {
   "name": "Tyradex",
-  "version": "1.0.2",
+  "version": "1.0.3.a1",
   "authors": [
-    {"name": "LassaInora", "email": "picselvaot@gmail.com"}
+    {
+      "name": "Axelle Viandier",
+      "email": "picselvaot@gmail.com"
+    }
   ],
   "description": "Tyradex for Python is an easy-to-use API based on the web version of Tyradex by Yarkis and Ashzuu."
 }
