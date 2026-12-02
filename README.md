@@ -1,18 +1,18 @@
 <div align="center">
 
-[![Logo Pokémon](https://raw.githubusercontent.com/LassaInora/Tyradex/refs/heads/images/logo.png)](https://tyradex.app/)
+[![Logo Pokémon](https://raw.githubusercontent.com/PicselVaot/Tyradex/refs/heads/images/logo.png)](https://tyradex.app/)
 # Tyradex for Python
-[![LassaInora - Tyradex](https://img.shields.io/static/v1?label=LassaInora&message=Tyradex&color=yellow&logo=github)](https://github.com/LassaInora/Tyradex "Go to GitHub repo")
-[![GitHub tag](https://img.shields.io/github/tag/LassaInora/Tyradex?include_prereleases=&sort=semver&color=orange)](https://github.com/LassaInora/Tyradex/releases/)
-[![stars - Tyradex](https://img.shields.io/github/stars/LassaInora/Tyradex?style=social)](https://github.com/LassaInora/Tyradex)
-[![forks - Tyradex](https://img.shields.io/github/forks/LassaInora/Tyradex?style=social)](https://github.com/LassaInora/Tyradex)
+[![PicselVaot - Tyradex](https://img.shields.io/static/v1?label=PicselVaot&message=Tyradex&color=yellow&logo=github)](https://github.com/PicselVaot/Tyradex "Go to GitHub repo")
+[![GitHub tag](https://img.shields.io/github/tag/PicselVaot/Tyradex?include_prereleases=&sort=semver&color=orange)](https://github.com/PicselVaot/Tyradex/releases/)
+[![stars - Tyradex](https://img.shields.io/github/stars/PicselVaot/Tyradex?style=social)](https://github.com/PicselVaot/Tyradex)
+[![forks - Tyradex](https://img.shields.io/github/forks/PicselVaot/Tyradex?style=social)](https://github.com/PicselVaot/Tyradex)
 
 [![PyPI version](https://badge.fury.io/py/Tyradex.svg)](https://badge.fury.io/py/Tyradex)
 [![Supported Versions](https://img.shields.io/pypi/pyversions/Tyradex.svg)](https://pypi.org/project/Tyradex)
 
 ___
 
-[![Click for README - French](https://img.shields.io/badge/Click_for_README-Français-red)](https://github.com/LassaInora/Tyradex/blob/V1.x.x/README_FRENCH.md)
+[![Click for README - French](https://img.shields.io/badge/Click_for_README-Français-red)](https://github.com/PicselVaot/Tyradex/blob/V1.x.x/README_FRENCH.md)
 
 ---
 
@@ -32,20 +32,20 @@ aspects of Pokémon data and includes functions to obtain lists of all Pokémon 
 ## Library Interface
 
 The Tyradex library for Python offers a simple and intuitive interface for use in your various projects.  
-→ [How to use the library?](https://github.com/LassaInora/Tyradex/wiki/Labrary-Interface)
+→ [How to use the library?](https://github.com/PicselVaot/Tyradex/wiki/Labrary-Interface)
 
 ## Command Line Interface
 
 This library also has a command-line interface that returns raw JSON data from the API, retaining the cache advantage
 of the Python adaptation.
-→ [How to use the CLI?](https://github.com/LassaInora/Tyradex/wiki/Command-Line-Interface)
+→ [How to use the CLI?](https://github.com/PicselVaot/Tyradex/wiki/Command-Line-Interface)
 
 # Dependencies
 
 This library uses dependencies
 
 * [requests](https://requests.readthedocs.io/en/latest/) created by [Kenneth Reitz](https://github.com/kennethreitz)
-* [pratik](https://github.com/LassaInora/Pratik) created by [LassaInora](https://github.com/LassaInora)
+* [pratik](https://github.com/PicselVaot/Pratik) created by [PicselVaot](https://github.com/PicselVaot)
 
 # API Reference
 
@@ -61,8 +61,8 @@ This library uses dependencies
 
 ### Python adaptation by
 
-* [LassaInora](https://github.com/LassaInora)
+* [PicselVaot](https://github.com/PicselVaot)
 
 # Licence
 
-This project is licensed under the [MIT License](https://github.com/LassaInora/Tyradex/blob/V1.x.x/LICENSE).
+This project is licensed under the [MIT License](https://github.com/PicselVaot/Tyradex/blob/V1.x.x/LICENSE).

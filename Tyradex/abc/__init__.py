@@ -5,7 +5,7 @@ All schema for Tyradex.
 """
 import locale
 
-DEFAULT_IMG = "https://raw.githubusercontent.com/LassaInora/Tyradex/refs/heads/images/clone.png"
+DEFAULT_IMG = "https://raw.githubusercontent.com/PicselVaot/Tyradex/refs/heads/images/clone.png"
 
 class NameModel:
     """ A multilingual name

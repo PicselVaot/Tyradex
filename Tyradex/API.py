@@ -49,7 +49,7 @@ class Tyradex:
 
     _HEADER = {
         "User-Agent": "Tyradex For Python Version {version}".format(version=_METADATA["version"]),
-        "From": "https://github.com/LassaInora/TyraDex",
+        "From": "https://github.com/PicselVaot/Tyradex",
         'Content-type': 'application/json'
     }
 

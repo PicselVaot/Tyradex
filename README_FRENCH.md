@@ -1,18 +1,18 @@
 <div align="center">
 
-[![Logo Pokémon](https://raw.githubusercontent.com/LassaInora/Tyradex/refs/heads/images/logo.png)](https://tyradex.app/)
+[![Logo Pokémon](https://raw.githubusercontent.com/PicselVaot/Tyradex/refs/heads/images/logo.png)](https://tyradex.app/)
 # Tyradex for Python
-[![LassaInora - Tyradex](https://img.shields.io/static/v1?label=LassaInora&message=Tyradex&color=yellow&logo=github)](https://github.com/LassaInora/Tyradex "Go to GitHub repo")
-[![GitHub tag](https://img.shields.io/github/tag/LassaInora/Tyradex?include_prereleases=&sort=semver&color=orange)](https://github.com/LassaInora/Tyradex/releases/)
-[![stars - Tyradex](https://img.shields.io/github/stars/LassaInora/Tyradex?style=social)](https://github.com/LassaInora/Tyradex)
-[![forks - Tyradex](https://img.shields.io/github/forks/LassaInora/Tyradex?style=social)](https://github.com/LassaInora/Tyradex)
+[![PicselVaot - Tyradex](https://img.shields.io/static/v1?label=PicselVaot&message=Tyradex&color=yellow&logo=github)](https://github.com/PicselVaot/Tyradex "Go to GitHub repo")
+[![GitHub tag](https://img.shields.io/github/tag/PicselVaot/Tyradex?include_prereleases=&sort=semver&color=orange)](https://github.com/PicselVaot/Tyradex/releases/)
+[![stars - Tyradex](https://img.shields.io/github/stars/PicselVaot/Tyradex?style=social)](https://github.com/PicselVaot/Tyradex)
+[![forks - Tyradex](https://img.shields.io/github/forks/PicselVaot/Tyradex?style=social)](https://github.com/PicselVaot/Tyradex)
 
 [![PyPI version](https://badge.fury.io/py/Tyradex.svg)](https://badge.fury.io/py/Tyradex)
 [![Supported Versions](https://img.shields.io/pypi/pyversions/Tyradex.svg)](https://pypi.org/project/Tyradex)
 
 ___
 
-[![Click for README - English](https://img.shields.io/badge/Click_for_README-English-red)](https://github.com/LassaInora/Tyradex/blob/V1.x.x/README.md)
+[![Click for README - English](https://img.shields.io/badge/Click_for_README-English-red)](https://github.com/PicselVaot/Tyradex/blob/V1.x.x/README.md)
 
 ---
 
@@ -36,20 +36,20 @@ d'obtenir les informations de façon claire et optimisée.
 
 La librairie Tyradex pour Python propose une interface simple et intuitive pour une utilisation dans vos différents
 projets.  
-→ [Comment utiliser la librairie ?](https://github.com/LassaInora/Tyradex/wiki/Labrary-Interface)
+→ [Comment utiliser la librairie ?](https://github.com/PicselVaot/Tyradex/wiki/Labrary-Interface)
 
 ## Interface en ligne de commande
 
 Cette librairie possède également une interface en ligne de commande renvoyer les données json brut de l'API en
 conservant l'avantage du cache de l'adaptation Python.  
-→ [Comment utiliser la CLI ?](https://github.com/LassaInora/Tyradex/wiki/Command-Line-Interface)
+→ [Comment utiliser la CLI ?](https://github.com/PicselVaot/Tyradex/wiki/Command-Line-Interface)
 
 # Dépendance
 
 Cette librairie utilise les dépendances
 
 * [requests](https://requests.readthedocs.io/en/latest/) créé par [Kenneth Reitz](https://github.com/kennethreitz)
-* [pratik](https://github.com/LassaInora/Pratik) créé par [LassaInora](https://github.com/LassaInora)
+* [pratik](https://github.com/PicselVaot/Pratik) créé par [PicselVaot](https://github.com/PicselVaot)
 
 # Référence de l'API
 
@@ -66,8 +66,8 @@ Cette librairie utilise les dépendances
 
 ### Adaptation Python par
 
-* [LassaInora](https://github.com/LassaInora)
+* [PicselVaot](https://github.com/PicselVaot)
 
 # Licence
 
-Ce projet est sous licence [MIT License](https://github.com/LassaInora/Tyradex/blob/V1.x.x/LICENSE).
+Ce projet est sous licence [MIT License](https://github.com/PicselVaot/Tyradex/blob/V1.x.x/LICENSE).
